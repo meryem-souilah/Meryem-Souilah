@@ -30,7 +30,7 @@ Data-driven recommendation of three bank branch locations: Medallion pipeline wi
 ETL pipeline from GTFS and OpenStreetMap data, exposed through a FastAPI REST API and an interactive map.
 `Python` `PostGIS` `FastAPI` `Leaflet.js`
 
-**[Access to healthcare, Casablanca-Settat](https://github.com/meryem-souilah/Acces_soins_Region_Casablanca-Settat)** *(in progress)*
+**[Access to healthcare, Casablanca-Settat](https://github.com/meryem-souilah/Acces_soins_Region_Casablanca-Settat)** 
 Travel-time accessibility to health facilities across 153 communes, to identify underserved areas.
 `Python` `QGIS` `OpenStreetMap`
 
