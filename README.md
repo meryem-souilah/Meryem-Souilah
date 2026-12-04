@@ -38,14 +38,3 @@ Machine learning pipeline on 84 network features with a custom outlier-handling 
 `Python` `scikit-learn` `Streamlit`
 
 
----
-
-## Tech stack
-
-| Area | Tools |
-|---|---|
-| Languages | Python, SQL, Java, JavaScript, C++ |
-| AI & Machine Learning | LLMs, RAG, AI agents, prompt engineering, scikit-learn, XGBoost, PyTorch, TensorFlow |
-| Data | PostgreSQL, ETL pipelines, data quality, pandas, NumPy, Power BI |
-| Backend & DevOps | FastAPI, Spring Boot, Node.js, React, Docker, Git, CI/CD |
-| Geospatial | PostGIS, QGIS, ArcGIS Pro, GeoServer, H3, Leaflet.js |
